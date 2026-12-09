@@ -8,7 +8,7 @@ An open-source automation toolkit designed to streamline project planning, data 
 - **Workflow Integration:** Lightweight scripts built to reduce repetitive documentation overhead.
 
 ## Getting Started
-1. Clone the repository: `git clone https://github.com/yourusername/auto-project-planner.git`
+1. Clone the repository: `git clone https://github.com/sdawon-svg/auto-project-planner.git`
 2. Configure your input templates in `/templates`
 3. Run the generator script to output formatted project reports.
 
